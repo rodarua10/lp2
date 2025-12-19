@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NervoCure Max - Solução para Dores e Formigamentos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1189768053339374');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {
+        content_name: 'NervoCure Max Landing Page',
+        content_category: 'Suplemento Alimentar',
+        content_ids: ['nervocure_max'],
+        content_type: 'product',
+        value: 177.00,
+        currency: 'BRL'
+    });
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1189768053339374&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background: white;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== TOP BANNER ===== */
+        .top-banner {
+            background-color: #FF9900;
+            color: white;
+            text-align: center;
+            padding: 12px 0;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            font-family: 'Poppins', sans-serif;
+            color: #FF9900;
+        }
+
+        nav {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            font-size: 14px;
+            transition: color 0.3s;
+            padding: 5px 10px;
+        }
+
+        nav a:hover {
+            color: #FF9900;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 40px;
+            padding: 80px 0;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .hero-content h1 .highlight {
+            color: #FF9900;
+        }
+
+        .rating-box {
+            background: #E8F0FF;
+            padding: 20px;
+            border-left: 4px solid #0066CC;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .rating-box strong {
+            display: block;
+            margin-bottom: 10px;
+            color: #0066CC;
+            font-size: 14px;
+        }
+
+        .stars {
+            color: #FFB800;
+            font-size: 18px;
+            margin-right: 10px;
+        }
+
+        .rating-number {
+            font-weight: bold;
+            color: #0066CC;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .benefits-list li {
+            padding: 10px 0;
+            display: flex;
+            align-items: flex-start;
+            font-size: 14px;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            color: #00AA00;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .hero-image {
+            background: #F5E6D3;
+            height: 450px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: #999;
+            font-weight: bold;
+            flex-direction: column;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 40px;
+            background-color: #FF9900;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: #E68A00;
+        }
+
+        .btn-blue {
+            background-color: #003366;
+        }
+
+        .btn-blue:hover {
+            background-color: #002244;
+        }
+
+        .btn-green {
+            background-color: #66BB6A;
+        }
+
+        .btn-green:hover {
+            background-color: #4CAF50;
+        }
+
+        /* ===== SECTIONS ===== */
+        section {
+            padding: 60px 0;
+        }
+
+        section.bg-light {
+            background-color: #F9F9F9;
+        }
+
+        section.bg-orange {
+            background-color: #FF9900;
+            color: white;
+        }
+
+        section h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        section h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        /* ===== RECOMENDAÇÃO SECTION ===== */
+        .recomendacao-text {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ===== CONDIÇÕES SECTION ===== */
+        .conditions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .condition-card {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .condition-icon {
+            width: 80px;
+            height: 80px;
+            background: #E8F0FF;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 40px;
+        }
+
+        .condition-card h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .condition-card p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        /* ===== CORPO PEDE SOCORRO ===== */
+        .corpo-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .corpo-image {
+            background: #F5E6D3;
+            height: 400px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: #999;
+            font-weight: bold;
+        }
+
+        .corpo-text h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .corpo-text p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .corpo-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .corpo-list li {
+            padding: 12px 0;
+            font-size: 15px;
+            border-bottom: 1px solid #E0E0E0;
+        }
+
+        .corpo-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-card .stars {
+            margin-bottom: 10px;
+        }
+
+        .testimonial-card p {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+          .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            background: #f0f0f0;
+            border: 2px dashed #FF9900;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Removido ícone de placeholder para evitar sobreposição com a imagem real */
+        .testimonial-avatar::before {
+            content: "";
+        }
+
+        .testimonial-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block; /* Alterado para block para que a imagem apareça quando o src for preenchido */
+        }
+
+        .testimonial-author strong {
+            display: block;
+            font-size: 13px;
+        }
+
+        .testimonial-author small {
+            color: #999;
+            font-size: 12px;
+        }
+
+        /* ===== DR. LAIR SECTION ===== */
+        .dr-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .dr-image {
+            background: #F5E6D3;
+            height: 400px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: #999;
+            font-weight: bold;
+        }
+
+        .dr-text p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ===== GARANTIA SECTION ===== */
+        .garantia-section {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .garantia-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .garantia-seal {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+            font-size: 40px;
+            flex-wrap: wrap;
+        }
+
+        .garantia-text {
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 30px 0;
+        }
+
+        /* ===== BÔNUS SECTION ===== */
+        .bonus-intro {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 50px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .bonus-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .bonus-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .bonus-icon {
+            width: 100px;
+            height: 100px;
+            background: #E8F0FF;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 50px;
+        }
+
+        .bonus-card h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .bonus-card p {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* ===== PRICING ===== */
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .pricing-card {
+            background: white;
+            border: 2px solid #E0E0E0;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .pricing-card.featured {
+            border-color: #FF9900;
+            box-shadow: 0 8px 20px rgba(255, 153, 0, 0.2);
+        }
+
+        .pricing-badge {
+            color: #FF9900;
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 13px;
+        }
+
+        .pricing-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .price-details {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            font-size: 36px;
+            font-weight: 900;
+            color: #FF9900;
+            margin: 20px 0;
+        }
+
+        .price-installment {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .pricing-features li {
+            padding: 8px 0;
+            font-size: 13px;
+            border-bottom: 1px solid #F0F0F0;
+        }
+
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+
+        .pricing-features li:before {
+            content: "✓ ";
+            color: #00AA00;
+            font-weight: bold;
+        }
+
+        /* ===== PRODUCT IMAGE ===== */
+        .product-image {
+            width: 100%;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* ===== FAQ ===== */
+        .faq-items {
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .faq-item {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            padding: 15px 20px;
+            background: white;
+            font-weight: 700;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 15px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+        }
+
+        .faq-question:hover {
+            background: #F9F9F9;
+        }
+
+        .faq-answer {
+            padding: 15px 20px 15px 50px;
+            display: block;
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+            background: #fff;
+        }
+
+        .faq-toggle {
+            font-size: 12px;
+            color: #333;
+            transform: rotate(90deg);
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact-section {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .contact-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .contact-section p {
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 40px 0 20px;
+            text-align: center;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .hero-content h1 {
+                font-size: 36px;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+
+            .pricing-cards {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            nav {
+                width: 100%;
+                justify-content: center;
+                margin-top: 10px;
+            }
+
+            nav a {
+                font-size: 12px;
+                padding: 5px 8px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 40px 0;
+                gap: 30px;
+            }
+
+            .hero-content h1 {
+                font-size: 28px;
+            }
+
+            .hero-image {
+                height: 300px;
+                font-size: 40px;
+            }
+
+            section {
+                padding: 40px 0;
+            }
+
+            section h2 {
+                font-size: 24px;
+            }
+
+            .corpo-section, .dr-section {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .corpo-image, .dr-image {
+                height: 300px;
+            }
+
+            .conditions {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .bonus-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .btn {
+                width: 100%;
+                padding: 12px 20px;
+                font-size: 14px;
+            }
+
+            .price {
+                font-size: 28px;
+            }
+
+            .garantia-seal {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .top-banner {
+                font-size: 12px;
+                padding: 10px 5px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            .hero-content h1 {
+                font-size: 24px;
+            }
+
+            section h2 {
+                font-size: 20px;
+            }
+
+            .hero-image {
+                height: 250px;
+                font-size: 30px;
+            }
+
+            .rating-box {
+                padding: 15px;
+            }
+
+            .benefits-list li {
+                font-size: 13px;
+            }
+
+            .pricing-card {
+                padding: 20px;
+            }
+
+            .product-image-placeholder {
+                height: 180px;
+            }
+
+            .product-image-placeholder::before {
+                font-size: 40px;
+            }
+
+            .faq-question {
+                padding: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- TOP BANNER -->
+    <div class="top-banner">
+        Frete grátis para todo o 🇧🇷
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">NervoCure Max®</div>
+                <nav>
+                    <a href="#beneficios">Benefícios</a>
+                    <a href="#depoimentos">Depoimentos</a>
+                    <a href="#precos">Preços</a>
+                    <a href="#faq">FAQ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section>
+        <div class="container">
+            <div class="hero">
+                <div class="hero-content">
+                <h1>ELE ESTÁ DE VOLTA ANIQUILANDO AS <span class="highlight">DORES</span> E FORMIGAMENTOS ATRAVÉS DA CIÊNCIA!</h1>
+                
+                <div class="rating-box">
+                    <strong>Segurança e eficácia comprovadas</strong>
+                    <div>
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-number">4.9/5 (9.784)</span>
+                    </div>
+                </div>
+
+                <ul class="benefits-list">
+                    <li>Auxilio na diminuição das dores, queimação, formigamentos, agulhadas, choques e dormencia.</li>
+                    <li>Diminui inchaço, inflamação e compressão dos nervos</li>
+                    <li>Protege e regenera o sistema nervoso</li>
+                    <li>Ajuda a se libertar dos analgésicos</li>
+                    <li>Melhore suas noites de sono</li>
+                </ul>
+
+                <button class="btn btn-blue">QUERO ME LIVRAR DAS DORES!</button>
+                </div>
+
+                <div class="hero-image">
+                <img src="/01/header img.png" alt="Caixa NervoCure Max 60 Cápsulas">
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECOMENDAÇÃO SECTION -->
+    <section class="bg-light">
+        <div class="container">
+            <h2>RECOMENDADO POR MÉDICOS E ORTOPEDISTAS EM <strong>MAIS DE 138 PAÍSES</strong></h2>
+            <h3 style="text-align: center; color: #FF9900; margin-bottom: 40px;">JUNTOS POR UM MUNDO MAIS SAUDÁVEL!</h3>
+            
+            <div class="recomendacao-image" style="margin-bottom: 30px;">
+                <img src="/01/paises.png" alt="Recomendado em mais de 138 países" style="max-width: 100%; height: auto; border-radius: 8px;">
+            </div>
+            
+            <div class="recomendacao-text">
+                <p><strong>NervoCure Max é um composto que une a inteligência de substâncias que, juntas, formam um poderoso mix de proteção e regeneração dos nervos.</strong></p>
+                
+                <p>Através do uso contínuo e na dosagem correta, o organismo passa a reduzir os sintomas da neuropatia, aliviar dores e formigamentos, melhorar a circulação, fortalecer a condução nervosa e restaurar o bem-estar diário.</p>
+                
+                <p>A exata manipulação, nas proporções ideais de <strong>Ácido Alfa-Lipóico, Curcumina, Magnésio, Complexo B e Extrato de Ginkgo Biloba</strong>, formam o <strong>Nervocure</strong>, uma fórmula inovadora recomendada para a saúde do sistema nervoso, alívio das dores neuropáticas e reconquista da qualidade de vida.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEU CORPO PEDE SOCORRO -->
+    <section id="beneficios">
+        <div class="container">
+            <h2>SEU CORPO PEDE <strong>SOCORRO</strong></h2>
+            
+            <div class="corpo-section">
+                <div class="corpo-image">
+                    <img src="/01/homem com dor .gif" alt="Homem sentindo dor nos nervos">
+                </div>
+                
+                <div class="corpo-text">
+                    <p>Aquela sensação de "mil agulhadas" nos pés e mãos, que não deixa você dormir, andar tranquilo ou sequer segurar uma xícara, não é normal.</p>
+                    <p><strong>É o sinal claro de que seus nervos estão em colapso e precisam de ajuda imediata.</strong></p>
+                    
+                    <h3>O NervoCure alivia dores causadas por:</h3>
+                    <ul class="corpo-list">
+                        <li>✓ Formigamentos, alfinetadas e choques em pés e mãos</li>
+                        <li>✓ Dor e queimação nas pernas, pés, mãos, e coluna</li>
+                        <li>✓ Dor Ciática e no nervo ciático</li>
+                        <li>✓ Neuropatia Diabética e Periférica</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="bg-light" id="depoimentos">
+        <div class="container">
+            <h2>Depoimentos reais de quem ja usou o nervocure</h2>
+            
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"NERVOCURE mudou minha vida! Sofria com neuropatia diabética nos pés, sentia uma queimação insuportável. Em poucos dias de uso, a dor e a sensação de queimação diminuíram drasticamente. Agora, posso caminhar sem dor. Recomendo a todos que sofrem com dores nos nervos!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="/01/dp f 1.png" alt="Juliana Ferreira">
+                        </div>
+                        <div>
+                            <strong>Juliana Ferreira</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Após anos lutando contra dores constantes no nervo ciático, encontrei alívio com NERVOCURE. A dor que me acompanhava diariamente começou a desaparecer já na primeira semana. É incrível poder voltar a fazer minhas atividades sem sentir dor. Esse produto é um verdadeiro salvador!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="/01/dp f 2.png" alt="Fernanda Pimenta">
+                        </div>
+                        <div>
+                            <strong>Fernanda Pimenta</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"O NERVOCURE é um divisor de águas para quem, como eu, vivia tomando analgésicos sem ver melhora real. A diferença é notável. Vale cada centavo!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="/01/dp m 1.png" alt="Fernando Aragão">
+                        </div>
+                        <div>
+                            <strong>Fernando Aragão</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Agradeço à equipe NERVOCURE pelo excelente produto. Minha qualidade de vida melhorou 100% desde que comecei a usar. As dores que me afligiam parecem ter diminuído significativamente. Obrigada!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="/01/dp f 3.png" alt="Maria Leão">
+                        </div>
+                        <div>
+                            <strong>Maria Leão</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DR. LAIR SECTION -->
+    <section>
+        <div class="container">
+            <h2>CONFIRA A OPINIÃO DO DR. LAIR SOBRE:</h2>
+            
+            <div class="dr-section">
+                <div class="dr-image">
+                    <img src="/01/doutor alir.png" alt="Dr. Lair recomendando NervoCure">
+                </div>
+                
+                <div class="dr-text">
+                    <p>Tive o prazer de conhecer NERVOCURE em um evento internacional realizado em Berlim, Alemanha.</p>
+                    
+                    <p>Após analisar a composição e os estudos sobre a eficácia de NERVOCURE, fiquei verdadeiramente impressionado. Ele age diretamente na regeneração dos nervos danificados, além de combater a inflamação e a compressão nervosa que tanto afetam a qualidade de vida dos pacientes.</p>
+                    
+                    <p>Com base em minha longa experiência médica, posso dizer que NERVOCURE representa um avanço significativo no tratamento natural das dores neuropáticas, sendo uma das fórmulas mais eficazes e com reconhecimento internacional que tive o prazer de descobrir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GARANTIA SECTION -->
+    <section class="bg-light">
+        <div class="container">
+            <div class="garantia-section">
+                <h2>Satisfação Garantida ou seu Dinheiro de Volta!</h2>
+                <h3 style="color: #FF9900;">90 Dias DE GARANTIA!</h3>
+                
+                <div class="garantia-seal">
+                    <span>🛡️</span>
+                    <span>✓</span>
+                    <span>🏆</span>
+                </div>
+                
+                <div class="garantia-text">
+                    <p>Não acredita em nós? Nós colocamos nossa confiança em nossa fórmula a ponto de oferecer uma <strong>garantia de satisfação de 90 dias.</strong></p>
+                    
+                    <p>Isso significa que se você não estiver completamente satisfeito com os resultados do tratamento, <strong>reembolsaremos 100% do seu dinheiro na hora.</strong></p>
+                    
+                    <p>Tudo isso com um garantia fornecida e aprovada pelo <strong>PROCON</strong>, você tem <strong>RISCO ZERO</strong> na sua compresa.</p>
+                </div>
+                
+                <button class="btn btn-blue">QUERO EXPERIMENTAR</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BÔNUS SECTION -->
+    <section class="bg-orange">
+        <div class="container">
+            <h2 style="color: white;">NervoCure Max! A PROVA DE FALHAS! TEM MAIS PRA VOCÊ...</h2>
+            
+            <div class="bonus-intro">
+                <p style="color: white;">Conheça nossos bônus e condições especiais, desenvolvidos exclusivamente para o Brasil. Para comemorar nossa chegada em terras brasileiras, estamos oferecendo <strong>três dos nossos melhores livros digitais</strong>, que juntos somam o valor de <strong>US$129,00</strong> — cerca de <strong>R$700,00 em bônus</strong>.</p>
+                <p style="color: white;"><strong>Mas hoje, eles serão entregues totalmente de presente para você.</strong></p>
+            </div>
+            
+            <h3 style="text-align: center; color: white; margin-bottom: 40px;">NOSSOS BÔNUS SÃO <strong>VERDADEIROS HERÓIS</strong> NESSA JORNADA</h3>
+            
+            <div class="bonus-cards">
+                <div class="bonus-card">
+                    <div class="bonus-icon">🧠</div>
+                    <h3>Limpeza Emocional</h3>
+                    <p><strong>A mente limpa e equilibrada mantém você longe da ansiedade e do sofrimento causado pelo formigamento.</strong> Esse equilíbrio é fundamental para que o <strong>Nervocure</strong> funcione no máximo da sua potência.</p>
+                </div>
+
+                <div class="bonus-card">
+                    <div class="bonus-icon">🥗</div>
+                    <h3>Plano Nutricional</h3>
+                    <p><strong>Ao começar a usar o Nervocure, naturalmente o seu corpo vai responder.</strong> Por isso, criamos um <strong>guia de apoio</strong> que mostra o passo a passo de como manter sua rotina sem ser limitado pelo formigamento, dores ou dormência.</p>
+                </div>
+
+                <div class="bonus-card">
+                    <div class="bonus-icon">🎯</div>
+                    <h3>Preparação</h3>
+                    <p>Para o início correto do uso do Nervocure, você pode passar por um processo de preparação do corpo e da mente que acelera os resultados e facilita a regeneração dos nervos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="precos">
+        <div class="container">
+            <h2>AGORA, <strong>ESCOLHA A MELHOR</strong> OPÇÃO PRA VOCÊ!</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 40px;">Aproveite os Bônus e condições especiais que preparamos pra você e alcance a Mudança de verdade.</p>
+            
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="product-image">
+                        <img src="/01/caixa 1 .png" alt="1 Caixa NervoCure Max">
+                    </div>
+                    <h3>1 Caixa</h3>
+                    <p class="price-details">Você recebe 30 dias de NERVOCURE + todos os bônus</p>
+                    <div class="price">R$ 177</div>
+                    <p class="price-installment">12x de R$18,31</p>
+                    <p style="color: #666; font-size: 13px; margin-bottom: 20px;">Preço com Desconto R$177,00 à vista!</p>
+                    <p style="color: #666; font-size: 13px; margin-bottom: 20px;">CHEGA DE 2-10 DIAS NA SUA CASA</p>
+                    <button class="btn">COMPRAR AGORA</button>
+                    <ul class="pricing-features">
+                        <li>60 cápsulas</li>
+                        <li>1 mês de uso</li>
+                        <li>Frete grátis</li>
+                        <li>+ 3 Bônus digitais</li>
+                    </ul>
+                </div>
+
+                <div class="pricing-card featured">
+                    <p class="pricing-badge">MAIS VENDIDO!</p>
+                    <div class="product-image">
+                        <img src="/01/3 caixas.png" alt="3 Caixas NervoCure Max">
+                    </div>
+                    <h3>3 Caixas</h3>
+                    <p class="price-details">Você recebe 90 dias de NERVOCURE + todos os bônus</p>
+                    <div class="price">R$ 267</div>
+                    <p class="price-installment">12x de R$27,61</p>
+                    <p style="color: #666; font-size: 13px; margin-bottom: 20px;">Preço com Desconto R$267 à vista!</p>
+                    <p style="color: #666; font-size: 13px; margin-bottom: 20px;">CHEGA DE 2-10 DIAS NA SUA CASA</p>
+                    <button class="btn">COMPRAR AGORA</button>
+                    <ul class="pricing-features">
+                        <li>180 cápsulas</li>
+                        <li>3 meses de uso</li>
+                        <li>Frete grátis</li>
+                        <li>+ 3 Bônus digitais</li>
+                    </ul>
+                </div>
+
+                <div class="pricing-card">
+                    <p class="pricing-badge">Tratamento Completo!</p>
+                    <div class="product-image">
+                        <img src="/01/5 caixas.png" alt="5 Caixas NervoCure Max">
+                    </div>
+                    <h3>5 Caixas</h3>
+                    <p class="price-details">Você recebe 150 dias de NERVOCURE+ todos os bônus</p>
+                    <div class="price">R$ 397</div>
+                    <p class="price-installment">12x de R$41,06</p>
+                    <p style="color: #666; font-size: 13px; margin-bottom: 20px;">Preço com Desconto R$397 à vista!</p>
+                    <p style="color: #666; font-size: 13px; margin-bottom: 20px;">CHEGA DE 2-10 DIAS NA SUA CASA</p>
+                    <button class="btn">COMPRAR AGORA</button>
+                    <ul class="pricing-features">
+                        <li>300 cápsulas</li>
+                        <li>5 meses de uso</li>
+                        <li>Frete grátis</li>
+                        <li>+ 3 Bônus digitais</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 40px; font-size: 14px; font-weight: 600;">3 Bônus + Frete Grátis para todo o Brasil 🇧🇷</p>
+        </div>
+    </section>
+
+    <!-- GARANTIA REFORÇADA -->
+    <section class="bg-light">
+        <div class="container" style="text-align: center; max-width: 900px; margin: 0 auto;">
+            <h2>VOCÊ TEM RESULTADOS OU <strong>NÓS TE DEVOLVEMOS CADA CENTAVO</strong> INVESTIDO</h2>
+            <p style="font-size: 15px; line-height: 1.8; margin-top: 20px;">Essa é mais uma prova que o NERVOCURE não falha com você. <strong>Se em 45 dias você tomar o NERVOCURE MAX, seguir o nosso processo e não tiver resultados</strong>, nós simplesmente vamos transferir pra sua conta cada centavo que você investiu!</p>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="bg-orange" id="faq">
+        <div class="container">
+            <h2 style="color: white;">CONFIRA AS PERGUNTAS MAIS FREQUENTES.</h2>
+            
+            <div class="faq-items">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-toggle">▶</span>
+                        <span>O site é seguro?</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sim, nosso site utiliza criptografia SSL de última geração para proteger todos os seus dados pessoais e financeiros. Todas as transações são seguras e protegidas.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-toggle">▶</span>
+                        <span>Quanto tempo leva para ver os primeiros resultados?</span>
+                    </div>
+                    <div class="faq-answer">
+                        Muitos clientes relatam melhoras em 2-3 semanas. Para resultados mais significativos, recomendamos usar por pelo menos 3 meses. Cada organismo é único, então os resultados podem variar.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-toggle">▶</span>
+                        <span>Estou muito velho para usar?</span>
+                    </div>
+                    <div class="faq-answer">
+                        Não! NervoCure é seguro para pessoas de todas as idades. Na verdade, muitos dos nossos clientes mais satisfeitos têm mais de 60 anos. Consulte seu médico se estiver tomando medicamentos específicos.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-toggle">▶</span>
+                        <span>E autorizado e aprovado pela ANVISA?</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sim! NervoCure recebeu o selo de aprovação da ANVISA, comprovando sua efetividade e segurança como suplemento alimentar.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-toggle">▶</span>
+                        <span>Qual prazo de entrega?</span>
+                    </div>
+                    <div class="faq-answer">
+                        O prazo de entrega é de 2 a 10 dias úteis para todo o Brasil. O frete é grátis para todos os pedidos.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-toggle">▶</span>
+                        <span>Quais as formas de pagamento?</span>
+                    </div>
+                    <div class="faq-answer">
+                        Aceitamos cartão de crédito, débito, PIX e boleto. Você pode parcelar em até 12x no cartão de crédito.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-toggle">▶</span>
+                        <span>Porque é diferentes dos demais tratamentos?</span>
+                    </div>
+                    <div class="faq-answer">
+                        NervoCure é diferente porque combina uma fórmula inovadora com ingredientes naturais clinicamente comprovados. Sua composição única de Ácido Alfa-Lipóico, Curcumina, Magnésio, Complexo B e Extrato de Ginkgo Biloba atua diretamente na regeneração dos nervos.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section>
+        <div class="container">
+            <div class="contact-section">
+                <h2>Ficou com alguma Dúvida?</h2>
+                <p>Se você tiver dúvidas ou quiser obter mais informações sobre nosso suplemento, estamos aqui para ajudar. Oferecemos um canal exclusivo de atendimento via <strong>WhatsApp</strong>, onde você pode conversar diretamente com nossos especialistas.</p>
+                <p>Nossa equipe está pronta para responder suas perguntas, fornecer orientações personalizadas e auxiliá-lo no processo de compra.</p>
+                <button class="btn btn-blue">QUERO FALAR COM OS ESPECIALISTAS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p><strong>NERVOCURE © Copyright 1987-2025</strong></p>
+            <p>Este produto não é um medicamente e sim um suplemento alimentar de uso amplo. As informações apresentadas nesta apresentação não têm conselho médico e não substitui tratamentos e diagnósticos feito por um profissional. Este produto recebeu o selo de aprovação da ANVISA, comprovando a sua efetividade e segurança.</p>
+            <p>Esse produto não tem intenção de dar diagnósticos, tratamentos, curas ou prevenir doenças. *Resultados podem variar de pessoa para pessoa. Consulte primeiro seu médico. Mantenha fora do alcance de crianças. Não exceda a dose recomendada. Se você estiver fazendo tratamento para um problema de saúde ou se estiver grávida ou amamentando, consulte primeiro seu médico.</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion removido para mostrar todas as perguntas
+        /* 
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const item = this.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+        */
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Botões de ação com evento Meta Pixel InitiateCheckout
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Disparar evento do Meta Pixel
+                if (typeof fbq === 'function') {
+                    fbq('track', 'InitiateCheckout');
+                }
+                
+                // Redirecionamento (Simulado)
+                console.log('Evento InitiateCheckout disparado. Redirecionando para checkout...');
+                // window.location.href = 'SUA_URL_DE_CHECKOUT_AQUI';
+            });
+        });
+    </script>
+</body>
+</html>
